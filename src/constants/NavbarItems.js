@@ -1,0 +1,15 @@
+export const NavbarItems = [
+    "OFFERS",
+    "EARRINGS",
+    "DEVOTIONAL",
+    "BANGLES",
+    "BRACELET",
+    "PLATINUM",
+    "SOLITAIRES",
+    "PENDANTS",
+    "RINGS",
+    "NOSEPINS",
+    "COUPLEBANDS",
+    "NECKLACE",
+    "NAVARATHNA",
+  ];
